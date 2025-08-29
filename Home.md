@@ -46,5 +46,4 @@ We may update this Privacy Policy from time to time. When we do, we will revise 
 
 Contact Us
 
-If you have questions or concerns about this policy or how the extension handles data, please contact us at support@example.com
- (replace with your actual support email address).
+If you have questions or concerns about this policy or how the extension handles data, please contact us at 
